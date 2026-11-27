@@ -1,0 +1,6 @@
+{
+  "name": "AeroBrief - Gestione Briefing Collettivi",
+  "description": "Calendario di gruppo per la pianificazione di briefing emergenza e impianti, notifiche dirette, sostituzioni autonome tra colleghi e log automatico di completamento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
